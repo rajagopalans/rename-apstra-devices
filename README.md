@@ -2,6 +2,7 @@
 This is a simple python script that can be used to rename devices in apstra
 It accepts a csv file.
 It will not commit changes.
+The script needs python3+ to work.
 
 ### Fill out list.csv
 It is of format
